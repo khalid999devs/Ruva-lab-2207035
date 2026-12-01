@@ -1,0 +1,16 @@
+// Reads two numbers and a letter from the keyboard
+
+launch {
+    vary a, b: real;
+    vary c: char;
+
+    ask("First number:", a);
+    ask("Second number:", b);
+    ask("Your initial:", c);
+
+    show("");
+    show("Sum:", a + b);
+    show("Difference:", a - b);
+    show("Product:", a * b);
+    show("Initial:", c);
+}

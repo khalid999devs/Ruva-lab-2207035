@@ -1,0 +1,11 @@
+// Dividing by a variable that holds zero
+
+launch {
+    vary a, b: int;
+
+    a = 10;
+    b = 0;
+
+    show("a is", a);
+    show("a / b is", a / b);
+}

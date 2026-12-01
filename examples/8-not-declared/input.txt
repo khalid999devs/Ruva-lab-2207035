@@ -1,0 +1,8 @@
+// x is used but never declared
+
+launch {
+    vary a: int = 5;
+
+    show("a is", a);
+    show("x is", x);
+}

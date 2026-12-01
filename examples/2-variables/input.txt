@@ -1,0 +1,31 @@
+// Types, constants and arithmetic
+
+keep k: int = 100;
+
+launch {
+    vary a: int = 17;
+    vary b: int = 5;
+    vary x: real = 2.5;
+    vary c: char = 'R';
+
+    show("a + b =", a + b);
+    show("a - b =", a - b);
+    show("a * b =", a * b);
+    show("a / b =", a / b);
+    show("a % b =", a % b);
+    show("b ^ 3 =", b ^ 3);
+    show("-a =", -a);
+
+    show("");
+    show("x * 4 =", x * 4);
+    show("(a + b) * x =", (a + b) * x);
+
+    show("");
+    show("Letter:", c);
+    show("Constant:", k);
+
+    b = a / b;
+
+    show("");
+    show("a / b stored in an int:", b);
+}

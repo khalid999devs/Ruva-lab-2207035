@@ -1,0 +1,21 @@
+// If, else if and else
+
+launch {
+    vary m: int = 72;
+    vary g: char;
+
+    show("Mark:", m);
+    show("Above 50:", m > 50);
+
+    check m >= 80 { g = 'A'; }
+    otherwise check m >= 70 { g = 'B'; }
+    otherwise check m >= 60 { g = 'C'; }
+    otherwise { g = 'F'; }
+
+    show("Grade:", g);
+
+    check m % 2 == 0 { show("The mark is even"); }
+    otherwise { show("The mark is odd"); }
+
+    check m != 100 { show("Not a full score"); }
+}

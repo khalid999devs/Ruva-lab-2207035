@@ -1,0 +1,4 @@
+// Rate and years shared with input.txt
+
+keep r: real = 1.05;
+keep y: int = 3;

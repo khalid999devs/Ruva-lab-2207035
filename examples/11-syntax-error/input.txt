@@ -1,0 +1,7 @@
+// Variable names must be one letter
+
+launch {
+    vary total: int = 10;
+
+    show(total);
+}

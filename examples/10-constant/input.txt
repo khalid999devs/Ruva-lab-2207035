@@ -1,0 +1,9 @@
+// Changing a constant is not allowed
+
+keep p: int = 40;
+
+launch {
+    show("Pass mark:", p);
+
+    p = 50;
+}

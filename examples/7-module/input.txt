@@ -1,0 +1,13 @@
+// Savings after some years, using values from module.txt
+
+launch {
+    vary m: real = 1000;
+    vary i: int;
+
+    show("Starting amount:", m);
+    show("Years:", y);
+
+    walk i from 0 until y { m = m * r; }
+
+    show("Final amount:", m);
+}

@@ -1,0 +1,21 @@
+// Counted loop and while loop
+
+launch {
+    vary i, s, n: int;
+
+    show("Counting from 0");
+    walk i from 0 until 5 { show(i); }
+
+    s = 0;
+    walk i from 1 until 11 { s = s + i; }
+
+    show("Sum of 1 to 10:", s);
+
+    n = 1;
+    during n < 100 { n = n * 2; }
+
+    show("First power of 2 above 100:", n);
+
+    i = 3;
+    during i-- { show("Hi"); }
+}

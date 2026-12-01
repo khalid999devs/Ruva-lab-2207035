@@ -1,0 +1,9 @@
+// First Ruva program
+
+/* This program prints a greeting
+   and a lucky number */
+
+launch {
+    show("Hello from Ruva");
+    show("Lucky number:", 7);    // a number after the text
+}
